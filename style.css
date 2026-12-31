@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+input, button {
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+#input {
+    padding: 8px;
+}
+#add-btn {
+    background-color: #2563EB;
+    color:#ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+li { 
+    margin-bottom: 10px;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    li:hover {
+        background-color: #eee;
+    }
+}
+        .done::before {
+            text-decoration: line-through;
+            color: gray;
+            
+        }
